@@ -1,0 +1,10 @@
+Options -Indexes
+
+RewriteEngine On
+
+# No redirigir si es un archivo o directorio real (ej: uploads)
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+# Redirigir todo lo demás al Front Controller
+RewriteRule ^(.+)$ index.php?url=$1 [QSA,L]

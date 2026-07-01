@@ -1,0 +1,90 @@
+/* ========================================================
+   Suplos Licitaciones - Estilos personalizados
+   Complementa Bootstrap 5.2
+   ======================================================== */
+
+:root {
+    --suplos-blue:    #1a3a6b;
+    --suplos-light:   #3a7bd5;
+    --suplos-gray:    #6c757d;
+    --suplos-border:  #dee2e6;
+}
+
+/* Navbar */
+.navbar-suplos {
+    background-color: var(--suplos-blue);
+}
+
+.navbar-suplos .navbar-brand {
+    color: #fff;
+    font-weight: 700;
+    font-size: 1.2rem;
+    letter-spacing: 0.5px;
+}
+
+/* Cards */
+.card-header-suplos {
+    background-color: var(--suplos-blue);
+    color: #fff;
+    font-weight: 600;
+}
+
+/* Tabla */
+.table thead th {
+    background-color: var(--suplos-blue);
+    color: #fff;
+    font-weight: 600;
+    white-space: nowrap;
+    vertical-align: middle;
+}
+
+/* Badges de estado */
+.badge-activo    { background-color: #198754; }
+.badge-inactivo  { background-color: #dc3545; }
+.badge-borrador  { background-color: #6c757d; }
+
+/* Contador de caracteres */
+.char-counter {
+    font-size: 0.78rem;
+    color: var(--suplos-gray);
+    text-align: right;
+}
+.char-counter.warning { color: #fd7e14; }
+.char-counter.danger  { color: #dc3545; font-weight: 600; }
+
+/* Spinner overlay */
+.loading-overlay {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 3rem;
+    gap: 1rem;
+    color: var(--suplos-gray);
+}
+
+/* Paginación */
+.pagination .page-link {
+    color: var(--suplos-blue);
+}
+.pagination .page-item.active .page-link {
+    background-color: var(--suplos-blue);
+    border-color:     var(--suplos-blue);
+    color: #fff;
+}
+
+/* Tabs detalle */
+.nav-tabs .nav-link.active {
+    color:            var(--suplos-blue);
+    border-bottom:    3px solid var(--suplos-blue);
+    font-weight: 600;
+}
+
+/* Alertas flotantes */
+.alert-float {
+    position: fixed;
+    top: 70px;
+    right: 20px;
+    z-index: 9999;
+    min-width: 300px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}

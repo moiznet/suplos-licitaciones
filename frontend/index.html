@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Licitaciones | Suplos</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="bg-light">
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-suplos px-4 py-2 mb-4">
+        <span class="navbar-brand"><i class="bi bi-file-earmark-text me-2"></i>Suplos · Licitaciones</span>
+        <a href="crear.html" class="btn btn-light btn-sm fw-semibold">
+            <i class="bi bi-plus-circle me-1"></i>Nueva Oferta
+        </a>
+    </nav>
+
+    <div id="app" class="container-fluid px-4">
+
+        <!-- Alerta flotante -->
+        <div v-if="alerta.visible"
+             :class="['alert', 'alert-float', 'alert-' + alerta.tipo, 'alert-dismissible']"
+             role="alert">
+            {{ alerta.mensaje }}
+            <button type="button" class="btn-close" @click="alerta.visible = false"></button>
+        </div>
+
+        <div class="card shadow-sm border-0">
+            <div class="card-header card-header-suplos d-flex justify-content-between align-items-center">
+                <span><i class="bi bi-list-ul me-2"></i>Listado de Ofertas</span>
+                <span class="badge bg-white text-dark">{{ paginacion.total || 0 }} registros</span>
+            </div>
+            <div class="card-body">
+
+                <!-- Filtros -->
+                <div class="row g-2 mb-3">
+                    <div class="col-md-6">
+                        <div class="input-group">
+                            <span class="input-group-text"><i class="bi bi-search"></i></span>
+                            <input type="text"
+                                   class="form-control"
+                                   v-model="filtro"
+                                   @input="buscarConDebounce"
+                                   placeholder="Buscar por consecutivo, objeto o descripción…">
+                            <button class="btn btn-outline-secondary" @click="limpiarFiltro" v-if="filtro">
+                                <i class="bi bi-x"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="col-md-2">
+                        <select class="form-select" v-model="porPagina" @change="cargar(1)">
+                            <option value="5">5 por página</option>
+                            <option value="10">10 por página</option>
+                            <option value="25">25 por página</option>
+                        </select>
+                    </div>
+                    <div class="col-md-4 text-end">
+                        <button class="btn btn-success" @click="exportarExcel" :disabled="exportando">
+                            <span v-if="exportando" class="spinner-border spinner-border-sm me-1"></span>
+                            <i v-else class="bi bi-file-earmark-excel me-1"></i>
+                            Exportar Excel
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Tabla -->
+                <div v-if="cargando" class="loading-overlay">
+                    <div class="spinner-border text-primary"></div>
+                    <span>Cargando ofertas…</span>
+                </div>
+
+                <div v-else>
+                    <div class="table-responsive">
+                        <table class="table table-hover align-middle mb-0">
+                            <thead>
+                                <tr>
+                                    <th>Consecutivo</th>
+                                    <th>Objeto</th>
+                                    <th>Descripción</th>
+                                    <th>Fecha Inicio</th>
+                                    <th>Fecha Cierre</th>
+                                    <th>Estado</th>
+                                    <th class="text-center">Acciones</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr v-if="ofertas.length === 0">
+                                    <td colspan="7" class="text-center py-4 text-muted">
+                                        <i class="bi bi-inbox fs-3 d-block mb-1"></i>
+                                        No hay ofertas registradas.
+                                    </td>
+                                </tr>
+                                <tr v-for="o in ofertas" :key="o.id">
+                                    <td><span class="badge bg-secondary">{{ o.consecutivo }}</span></td>
+                                    <td>{{ truncar(o.objeto, 50) }}</td>
+                                    <td class="text-muted small">{{ truncar(o.descripcion, 60) }}</td>
+                                    <td>{{ formatFecha(o.fecha_inicio) }}</td>
+                                    <td>{{ formatFecha(o.fecha_cierre) }}</td>
+                                    <td>
+                                        <span :class="['badge', estadoClass(o.estado)]">{{ o.estado }}</span>
+                                    </td>
+                                    <td class="text-center">
+                                        <a :href="'detalle.html?id=' + o.id"
+                                           class="btn btn-sm btn-outline-primary">
+                                            <i class="bi bi-eye"></i> Ver
+                                        </a>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <!-- Paginación -->
+                    <nav v-if="paginacion.last_page > 1" class="mt-3">
+                        <ul class="pagination justify-content-center mb-0">
+                            <li class="page-item" :class="{ disabled: paginacion.current_page === 1 }">
+                                <button class="page-link" @click="cargar(paginacion.current_page - 1)">
+                                    <i class="bi bi-chevron-left"></i>
+                                </button>
+                            </li>
+                            <li v-for="p in paginas"
+                                :key="p"
+                                class="page-item"
+                                :class="{ active: p === paginacion.current_page }">
+                                <button class="page-link" @click="cargar(p)">{{ p }}</button>
+                            </li>
+                            <li class="page-item" :class="{ disabled: paginacion.current_page === paginacion.last_page }">
+                                <button class="page-link" @click="cargar(paginacion.current_page + 1)">
+                                    <i class="bi bi-chevron-right"></i>
+                                </button>
+                            </li>
+                        </ul>
+                        <p class="text-center text-muted small mt-1">
+                            Página {{ paginacion.current_page }} de {{ paginacion.last_page }}
+                            ({{ paginacion.total }} registros)
+                        </p>
+                    </nav>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <script src="https://unpkg.com/vue@2.6.14/dist/vue.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/config.js"></script>
+    <script src="js/listado.js"></script>
+</body>
+</html>

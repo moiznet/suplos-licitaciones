@@ -1,0 +1,120 @@
+[28-Jun-2026 00:26:40 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined method PhpOffice\PhpSpreadsheet\Worksheet\Worksheet::setCellValueByColumnAndRow() in C:\Users\Sebastian\Desktop\suplos\suplos-mvc\api\src\Controllers\OfertaController.php:247
+Stack trace:
+#0 C:\Users\Sebastian\Desktop\suplos\suplos-mvc\api\index.php(78): App\Controllers\OfertaController->excel(NULL)
+#1 {main}
+  thrown in C:\Users\Sebastian\Desktop\suplos\suplos-mvc\api\src\Controllers\OfertaController.php on line 247
+[28-Jun-2026 00:26:42 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined method PhpOffice\PhpSpreadsheet\Worksheet\Worksheet::setCellValueByColumnAndRow() in C:\Users\Sebastian\Desktop\suplos\suplos-mvc\api\src\Controllers\OfertaController.php:247
+Stack trace:
+#0 C:\Users\Sebastian\Desktop\suplos\suplos-mvc\api\index.php(78): App\Controllers\OfertaController->excel(NULL)
+#1 {main}
+  thrown in C:\Users\Sebastian\Desktop\suplos\suplos-mvc\api\src\Controllers\OfertaController.php on line 247
+[28-Jun-2026 00:26:43 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined method PhpOffice\PhpSpreadsheet\Worksheet\Worksheet::setCellValueByColumnAndRow() in C:\Users\Sebastian\Desktop\suplos\suplos-mvc\api\src\Controllers\OfertaController.php:247
+Stack trace:
+#0 C:\Users\Sebastian\Desktop\suplos\suplos-mvc\api\index.php(78): App\Controllers\OfertaController->excel(NULL)
+#1 {main}
+  thrown in C:\Users\Sebastian\Desktop\suplos\suplos-mvc\api\src\Controllers\OfertaController.php on line 247
+[28-Jun-2026 00:26:44 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined method PhpOffice\PhpSpreadsheet\Worksheet\Worksheet::setCellValueByColumnAndRow() in C:\Users\Sebastian\Desktop\suplos\suplos-mvc\api\src\Controllers\OfertaController.php:247
+Stack trace:
+#0 C:\Users\Sebastian\Desktop\suplos\suplos-mvc\api\index.php(78): App\Controllers\OfertaController->excel(NULL)
+#1 {main}
+  thrown in C:\Users\Sebastian\Desktop\suplos\suplos-mvc\api\src\Controllers\OfertaController.php on line 247
+[28-Jun-2026 00:26:45 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined method PhpOffice\PhpSpreadsheet\Worksheet\Worksheet::setCellValueByColumnAndRow() in C:\Users\Sebastian\Desktop\suplos\suplos-mvc\api\src\Controllers\OfertaController.php:247
+Stack trace:
+#0 C:\Users\Sebastian\Desktop\suplos\suplos-mvc\api\index.php(78): App\Controllers\OfertaController->excel(NULL)
+#1 {main}
+  thrown in C:\Users\Sebastian\Desktop\suplos\suplos-mvc\api\src\Controllers\OfertaController.php on line 247
+[28-Jun-2026 00:26:45 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined method PhpOffice\PhpSpreadsheet\Worksheet\Worksheet::setCellValueByColumnAndRow() in C:\Users\Sebastian\Desktop\suplos\suplos-mvc\api\src\Controllers\OfertaController.php:247
+Stack trace:
+#0 C:\Users\Sebastian\Desktop\suplos\suplos-mvc\api\index.php(78): App\Controllers\OfertaController->excel(NULL)
+#1 {main}
+  thrown in C:\Users\Sebastian\Desktop\suplos\suplos-mvc\api\src\Controllers\OfertaController.php on line 247
+[28-Jun-2026 00:30:19 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined method PhpOffice\PhpSpreadsheet\Worksheet\Worksheet::setCellValueByColumnAndRow() in C:\Users\Sebastian\Desktop\suplos\suplos-mvc\api\src\Controllers\OfertaController.php:247
+Stack trace:
+#0 C:\Users\Sebastian\Desktop\suplos\suplos-mvc\api\index.php(78): App\Controllers\OfertaController->excel(NULL)
+#1 {main}
+  thrown in C:\Users\Sebastian\Desktop\suplos\suplos-mvc\api\src\Controllers\OfertaController.php on line 247
+[28-Jun-2026 00:30:24 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined method PhpOffice\PhpSpreadsheet\Worksheet\Worksheet::setCellValueByColumnAndRow() in C:\Users\Sebastian\Desktop\suplos\suplos-mvc\api\src\Controllers\OfertaController.php:247
+Stack trace:
+#0 C:\Users\Sebastian\Desktop\suplos\suplos-mvc\api\index.php(78): App\Controllers\OfertaController->excel(NULL)
+#1 {main}
+  thrown in C:\Users\Sebastian\Desktop\suplos\suplos-mvc\api\src\Controllers\OfertaController.php on line 247
+[28-Jun-2026 00:30:25 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined method PhpOffice\PhpSpreadsheet\Worksheet\Worksheet::setCellValueByColumnAndRow() in C:\Users\Sebastian\Desktop\suplos\suplos-mvc\api\src\Controllers\OfertaController.php:247
+Stack trace:
+#0 C:\Users\Sebastian\Desktop\suplos\suplos-mvc\api\index.php(78): App\Controllers\OfertaController->excel(NULL)
+#1 {main}
+  thrown in C:\Users\Sebastian\Desktop\suplos\suplos-mvc\api\src\Controllers\OfertaController.php on line 247
+[28-Jun-2026 00:30:26 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined method PhpOffice\PhpSpreadsheet\Worksheet\Worksheet::setCellValueByColumnAndRow() in C:\Users\Sebastian\Desktop\suplos\suplos-mvc\api\src\Controllers\OfertaController.php:247
+Stack trace:
+#0 C:\Users\Sebastian\Desktop\suplos\suplos-mvc\api\index.php(78): App\Controllers\OfertaController->excel(NULL)
+#1 {main}
+  thrown in C:\Users\Sebastian\Desktop\suplos\suplos-mvc\api\src\Controllers\OfertaController.php on line 247
+[28-Jun-2026 00:30:27 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined method PhpOffice\PhpSpreadsheet\Worksheet\Worksheet::setCellValueByColumnAndRow() in C:\Users\Sebastian\Desktop\suplos\suplos-mvc\api\src\Controllers\OfertaController.php:247
+Stack trace:
+#0 C:\Users\Sebastian\Desktop\suplos\suplos-mvc\api\index.php(78): App\Controllers\OfertaController->excel(NULL)
+#1 {main}
+  thrown in C:\Users\Sebastian\Desktop\suplos\suplos-mvc\api\src\Controllers\OfertaController.php on line 247
+[28-Jun-2026 00:30:27 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined method PhpOffice\PhpSpreadsheet\Worksheet\Worksheet::setCellValueByColumnAndRow() in C:\Users\Sebastian\Desktop\suplos\suplos-mvc\api\src\Controllers\OfertaController.php:247
+Stack trace:
+#0 C:\Users\Sebastian\Desktop\suplos\suplos-mvc\api\index.php(78): App\Controllers\OfertaController->excel(NULL)
+#1 {main}
+  thrown in C:\Users\Sebastian\Desktop\suplos\suplos-mvc\api\src\Controllers\OfertaController.php on line 247
+[28-Jun-2026 00:30:28 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined method PhpOffice\PhpSpreadsheet\Worksheet\Worksheet::setCellValueByColumnAndRow() in C:\Users\Sebastian\Desktop\suplos\suplos-mvc\api\src\Controllers\OfertaController.php:247
+Stack trace:
+#0 C:\Users\Sebastian\Desktop\suplos\suplos-mvc\api\index.php(78): App\Controllers\OfertaController->excel(NULL)
+#1 {main}
+  thrown in C:\Users\Sebastian\Desktop\suplos\suplos-mvc\api\src\Controllers\OfertaController.php on line 247
+[28-Jun-2026 00:30:29 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined method PhpOffice\PhpSpreadsheet\Worksheet\Worksheet::setCellValueByColumnAndRow() in C:\Users\Sebastian\Desktop\suplos\suplos-mvc\api\src\Controllers\OfertaController.php:247
+Stack trace:
+#0 C:\Users\Sebastian\Desktop\suplos\suplos-mvc\api\index.php(78): App\Controllers\OfertaController->excel(NULL)
+#1 {main}
+  thrown in C:\Users\Sebastian\Desktop\suplos\suplos-mvc\api\src\Controllers\OfertaController.php on line 247
+[28-Jun-2026 00:30:30 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined method PhpOffice\PhpSpreadsheet\Worksheet\Worksheet::setCellValueByColumnAndRow() in C:\Users\Sebastian\Desktop\suplos\suplos-mvc\api\src\Controllers\OfertaController.php:247
+Stack trace:
+#0 C:\Users\Sebastian\Desktop\suplos\suplos-mvc\api\index.php(78): App\Controllers\OfertaController->excel(NULL)
+#1 {main}
+  thrown in C:\Users\Sebastian\Desktop\suplos\suplos-mvc\api\src\Controllers\OfertaController.php on line 247
+[28-Jun-2026 00:30:34 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined method PhpOffice\PhpSpreadsheet\Worksheet\Worksheet::setCellValueByColumnAndRow() in C:\Users\Sebastian\Desktop\suplos\suplos-mvc\api\src\Controllers\OfertaController.php:247
+Stack trace:
+#0 C:\Users\Sebastian\Desktop\suplos\suplos-mvc\api\index.php(78): App\Controllers\OfertaController->excel(NULL)
+#1 {main}
+  thrown in C:\Users\Sebastian\Desktop\suplos\suplos-mvc\api\src\Controllers\OfertaController.php on line 247
+[28-Jun-2026 00:30:35 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined method PhpOffice\PhpSpreadsheet\Worksheet\Worksheet::setCellValueByColumnAndRow() in C:\Users\Sebastian\Desktop\suplos\suplos-mvc\api\src\Controllers\OfertaController.php:247
+Stack trace:
+#0 C:\Users\Sebastian\Desktop\suplos\suplos-mvc\api\index.php(78): App\Controllers\OfertaController->excel(NULL)
+#1 {main}
+  thrown in C:\Users\Sebastian\Desktop\suplos\suplos-mvc\api\src\Controllers\OfertaController.php on line 247
+[28-Jun-2026 00:30:36 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined method PhpOffice\PhpSpreadsheet\Worksheet\Worksheet::setCellValueByColumnAndRow() in C:\Users\Sebastian\Desktop\suplos\suplos-mvc\api\src\Controllers\OfertaController.php:247
+Stack trace:
+#0 C:\Users\Sebastian\Desktop\suplos\suplos-mvc\api\index.php(78): App\Controllers\OfertaController->excel(NULL)
+#1 {main}
+  thrown in C:\Users\Sebastian\Desktop\suplos\suplos-mvc\api\src\Controllers\OfertaController.php on line 247
+[28-Jun-2026 00:30:36 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined method PhpOffice\PhpSpreadsheet\Worksheet\Worksheet::setCellValueByColumnAndRow() in C:\Users\Sebastian\Desktop\suplos\suplos-mvc\api\src\Controllers\OfertaController.php:247
+Stack trace:
+#0 C:\Users\Sebastian\Desktop\suplos\suplos-mvc\api\index.php(78): App\Controllers\OfertaController->excel(NULL)
+#1 {main}
+  thrown in C:\Users\Sebastian\Desktop\suplos\suplos-mvc\api\src\Controllers\OfertaController.php on line 247
+[28-Jun-2026 00:30:36 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined method PhpOffice\PhpSpreadsheet\Worksheet\Worksheet::setCellValueByColumnAndRow() in C:\Users\Sebastian\Desktop\suplos\suplos-mvc\api\src\Controllers\OfertaController.php:247
+Stack trace:
+#0 C:\Users\Sebastian\Desktop\suplos\suplos-mvc\api\index.php(78): App\Controllers\OfertaController->excel(NULL)
+#1 {main}
+  thrown in C:\Users\Sebastian\Desktop\suplos\suplos-mvc\api\src\Controllers\OfertaController.php on line 247
+[28-Jun-2026 00:30:37 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined method PhpOffice\PhpSpreadsheet\Worksheet\Worksheet::setCellValueByColumnAndRow() in C:\Users\Sebastian\Desktop\suplos\suplos-mvc\api\src\Controllers\OfertaController.php:247
+Stack trace:
+#0 C:\Users\Sebastian\Desktop\suplos\suplos-mvc\api\index.php(78): App\Controllers\OfertaController->excel(NULL)
+#1 {main}
+  thrown in C:\Users\Sebastian\Desktop\suplos\suplos-mvc\api\src\Controllers\OfertaController.php on line 247
+[28-Jun-2026 00:36:17 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined method PhpOffice\PhpSpreadsheet\Worksheet\Worksheet::setCellValueByColumnAndRow() in C:\Users\Sebastian\Desktop\suplos\suplos-mvc\api\src\Controllers\OfertaController.php:247
+Stack trace:
+#0 C:\Users\Sebastian\Desktop\suplos\suplos-mvc\api\index.php(78): App\Controllers\OfertaController->excel(NULL)
+#1 {main}
+  thrown in C:\Users\Sebastian\Desktop\suplos\suplos-mvc\api\src\Controllers\OfertaController.php on line 247
+[28-Jun-2026 00:39:59 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined method PhpOffice\PhpSpreadsheet\Worksheet\Worksheet::setCellValueByColumnAndRow() in C:\Users\Sebastian\Desktop\suplos\suplos-mvc\api\src\Controllers\OfertaController.php:247
+Stack trace:
+#0 C:\Users\Sebastian\Desktop\suplos\suplos-mvc\api\index.php(78): App\Controllers\OfertaController->excel(NULL)
+#1 {main}
+  thrown in C:\Users\Sebastian\Desktop\suplos\suplos-mvc\api\src\Controllers\OfertaController.php on line 247
+[28-Jun-2026 00:58:16 Europe/Berlin] PHP Fatal error:  Uncaught Error: Undefined constant PhpOffice\PhpSpreadsheet\Style\NumberFormat::FORMAT_DATE_YYYYMMDD2 in C:\Users\Sebastian\Desktop\suplos\suplos-mvc\api\src\Controllers\OfertaController.php:268
+Stack trace:
+#0 C:\Users\Sebastian\Desktop\suplos\suplos-mvc\api\index.php(78): App\Controllers\OfertaController->excel(NULL)
+#1 {main}
+  thrown in C:\Users\Sebastian\Desktop\suplos\suplos-mvc\api\src\Controllers\OfertaController.php on line 268
